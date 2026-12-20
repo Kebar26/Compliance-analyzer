@@ -1,0 +1,255 @@
+{
+  "meta": {
+    "version": "1.0",
+    "last_reviewed": "2026-12-20",
+    "scope_note": "Initial screening rules for a university project. Not exhaustive and not legal advice. Requirements differ between emirates and free zones (e.g. DIFC, ADGM, DMCC).",
+    "verification_levels": {
+      "verified_official": "Core statements confirmed on an official UAE government or regulator page.",
+      "partially_verified": "Core regime confirmed on official pages, but some details (e.g. emirate-level commercial licensing steps) were only found in secondary sources or not found. Confirm with the authority.",
+      "unverified": "Not confirmed against current legislation."
+    }
+  },
+  "classifications": {
+    "prohibited": {
+      "label": "Potentially prohibited / unlawful",
+      "colour": "red"
+    },
+    "restricted": {
+      "label": "Restricted / special licensing required",
+      "colour": "orange"
+    },
+    "regulated": {
+      "label": "Regulated / additional approval required",
+      "colour": "blue"
+    },
+    "no_issue": {
+      "label": "No apparent issue detected",
+      "colour": "green"
+    }
+  },
+  "categories": [
+    {
+      "id": "gambling",
+      "activity_name": "Gambling and commercial gaming",
+      "keywords": ["gambling", "casino", "betting", "sports betting", "wagering", "online poker", "slot machines", "lottery", "bingo", "iGaming", "sportsbook", "real-money gaming", "gaming platform with cash prizes"],
+      "default_classification": "prohibited",
+      "allowed_classifications": ["prohibited", "restricted"],
+      "regulatory_authorities": ["General Commercial Gaming Regulatory Authority (GCGRA)"],
+      "explanation": "Gambling is a criminal offence under the UAE Crimes and Penalties Law (Federal Decree-Law No. 31 of 2021). Commercial gaming is lawful only when conducted under a licence from the federal GCGRA. Operating, facilitating or taking part in commercial gaming without a valid licence is illegal. Only a small number of licences have been issued, so an ordinary start-up should treat an unlicensed gambling business model as potentially unlawful.",
+      "licensing_requirements": [
+        "A commercial gaming licence from the GCGRA is required for operators and for gaming-related vendors and key persons.",
+        "Commercial gaming is only permitted in emirates that allow it; confirm the position for the intended emirate."
+      ],
+      "reference_url": "https://gcgra.gov.ae/en/legislation-compliance/legislation/uae-federal-laws",
+      "additional_references": [
+        {"title": "Crimes and Penalties Law (UAE Legislation portal)", "url": "https://uaelegislation.gov.ae/en/legislations/1529"},
+        {"title": "GCGRA press release on the establishment of the regulator", "url": "https://gcgra.gov.ae/en/news/press-releases/september-2023-press-release-commercial-gaming-regulator-established-in-uae"}
+      ],
+      "jurisdiction_notes": "Federal regulator, but the opt-in position of each emirate was not confirmed from an official source.",
+      "verification": {
+        "status": "partially_verified",
+        "notes": "GCGRA role and licence-only position confirmed on GCGRA/official legislation pages and published press coverage; emirate opt-in detail came from law-firm commentary only."
+      }
+    },
+    {
+      "id": "alcohol",
+      "activity_name": "Alcohol production, distribution and sales",
+      "keywords": ["alcohol", "alcoholic beverages", "liquor", "wine", "beer", "spirits", "brewery", "distillery", "bar", "pub", "liquor store", "alcohol distribution", "serving alcohol"],
+      "default_classification": "restricted",
+      "allowed_classifications": ["restricted", "regulated", "prohibited"],
+      "regulatory_authorities": ["Ministry of Interior / Dubai Police (alcohol import control, per u.ae)", "Emirate-level licensing authorities (varies by emirate)"],
+      "explanation": "Alcohol is not banned outright in the UAE but is tightly controlled. Alcoholic drinks are a restricted import category overseen by the Ministry of Interior / Dubai Police. Commercial sale, distribution and service require appropriate licences and the rules differ between emirates; secondary sources report that Sharjah prohibits alcohol sales entirely. Unlicensed sale, manufacture, transport or distribution is unlawful.",
+      "licensing_requirements": [
+        "Commercial alcohol activities need specific licences and premises approvals from the competent emirate-level authority.",
+        "Importing alcohol is a restricted category requiring prior approval."
+      ],
+      "reference_url": "https://u.ae/en/information-and-services/finance-and-investment/clearing-the-customs-and-paying-customs-duty/restricted-items-in-the-uae",
+      "additional_references": [],
+      "jurisdiction_notes": "Varies significantly by emirate and by free zone. Official commercial licensing procedures were not found during verification.",
+      "verification": {
+        "status": "partially_verified",
+        "notes": "Restricted-import status confirmed on u.ae. Emirate-level commercial licensing detail, the Sharjah position and age limits come from secondary sources and were not confirmed on an official page."
+      }
+    },
+    {
+      "id": "tobacco",
+      "activity_name": "Tobacco products",
+      "keywords": ["tobacco", "cigarettes", "cigars", "shisha", "hookah", "waterpipe", "vape", "e-cigarette", "nicotine", "smoking products"],
+      "default_classification": "restricted",
+      "allowed_classifications": ["restricted", "regulated"],
+      "regulatory_authorities": ["Federal Tax Authority (excise tax and marking scheme)", "Local or free zone licensing authority (cultivation / manufacturing licences)", "Ministry of Health and Prevention (tobacco control policy)"],
+      "explanation": "Tobacco products are lawful but regulated. They carry excise tax and must bear digital tracking marks showing tax has been paid. Federal tobacco-control rules prohibit sales to people under 18. Manufacturing and cultivation require a licence from the competent local or free zone licensing authority.",
+      "licensing_requirements": [
+        "Excise tax registration and compliance with the tobacco marking scheme administered by the Federal Tax Authority.",
+        "Licence from the local or free zone licensing authority for manufacturing or cultivation.",
+        "Compliance with age restrictions and federal tobacco control rules."
+      ],
+      "reference_url": "https://u.ae/en/information-and-services/health-and-fitness/Policy-and-governance/tobacco-provisions",
+      "additional_references": [
+        {"title": "Federal Decree by Law No. 7 of 2017 on Excise Tax", "url": "https://uaelegislation.gov.ae/en/legislations/1223/download"},
+        {"title": "Cabinet Resolution No. 42 of 2018 on Marking Tobacco and Tobacco Products", "url": "https://uaelegislation.gov.ae/en/legislations/2935/download"}
+      ],
+      "jurisdiction_notes": "Retail trading licences are issued by the relevant emirate or free zone; extra product approvals can apply.",
+      "verification": {
+        "status": "partially_verified",
+        "notes": "Excise tax, marking scheme and age restriction confirmed on official pages. Specific retail licensing steps and rules for vaping products were not verified."
+      }
+    },
+    {
+      "id": "crypto",
+      "activity_name": "Cryptocurrency exchanges and virtual asset services",
+      "keywords": ["cryptocurrency", "crypto exchange", "bitcoin", "virtual assets", "digital assets", "token", "NFT", "stablecoin", "crypto wallet", "custody", "DeFi", "crypto trading", "blockchain exchange"],
+      "default_classification": "restricted",
+      "allowed_classifications": ["restricted", "regulated"],
+      "regulatory_authorities": ["Virtual Assets Regulatory Authority (VARA) - Dubai excluding DIFC", "Dubai Financial Services Authority (DFSA) - DIFC", "Financial Services Regulatory Authority (FSRA) - ADGM", "Securities and Commodities Authority (SCA) - federal onshore"],
+      "explanation": "Virtual asset activities are lawful in the UAE when licensed by the competent regulator. Which regulator applies depends on where the business is located (Dubai mainland and most free zones, DIFC, ADGM, or onshore elsewhere). VARA licenses and supervises virtual asset activities such as exchange, broker-dealer, custody, lending and management in Dubai outside the DIFC.",
+      "licensing_requirements": [
+        "Licence or registration from the competent virtual asset regulator for the specific activity.",
+        "Anti-money-laundering and counter-terrorist-financing compliance obligations."
+      ],
+      "reference_url": "https://www.vara.ae/en/",
+      "additional_references": [
+        {"title": "u.ae - Regulation of digital properties", "url": "https://u.ae/en/about-the-uae/digital-uae/regulatory-framework/regulation-of-digital-properties"}
+      ],
+      "jurisdiction_notes": "Multiple regulators; requirements and licensing frameworks differ by jurisdiction.",
+      "verification": {
+        "status": "partially_verified",
+        "notes": "VARA remit confirmed on official VARA/u.ae pages. The DIFC, ADGM and SCA allocation is from a law-firm comparison and should be checked with each regulator."
+      }
+    },
+    {
+      "id": "weapons",
+      "activity_name": "Weapons trading",
+      "keywords": ["weapons", "firearms", "guns", "ammunition", "explosives", "arms dealing", "military equipment", "rifles", "hunting weapons", "tactical gear with weapons"],
+      "default_classification": "restricted",
+      "allowed_classifications": ["restricted", "prohibited"],
+      "regulatory_authorities": ["Ministry of Interior", "Ministry of Defence", "Weapons and Hazardous Substances Office"],
+      "explanation": "Under Federal Decree-Law No. 17 of 2019, possession, trade, import, export, manufacture and repair of weapons, ammunition, explosives and military materiel are not permitted without a licence or permit. The licensing authority may refuse or restrict a licence without stating reasons, so approval is discretionary and in practice difficult.",
+      "licensing_requirements": [
+        "Licence or permit from the competent licensing authority for each activity (trade, import, manufacture, repair, etc.).",
+        "Licences are issued to the named beneficiary and registered for the location of trade."
+      ],
+      "reference_url": "https://u.ae/en/information-and-services/justice-safety-and-the-law/maintaining-safety-and-security",
+      "additional_references": [
+        {"title": "Federal Decree-Law No. 17 of 2019 (UAE Ministry of Justice legal portal)", "url": "https://elaws.moj.gov.ae/UAE-MOJ_LC-En/00_WEAPONS/UAE-LC-En_2019-08-29_00017_Markait.html"}
+      ],
+      "jurisdiction_notes": "Federal regime.",
+      "verification": {
+        "status": "verified_official",
+        "notes": "Confirmed on u.ae and the Ministry of Justice legal portal."
+      }
+    },
+    {
+      "id": "pharma",
+      "activity_name": "Pharmaceutical businesses",
+      "keywords": ["pharmacy", "pharmaceutical", "medicines", "drugs", "prescription", "medical products", "drug manufacturing", "medical warehouse", "online pharmacy", "medical devices", "over-the-counter medicine"],
+      "default_classification": "restricted",
+      "allowed_classifications": ["restricted", "regulated"],
+      "regulatory_authorities": ["Ministry of Health and Prevention (MOHAP)", "Emirates Drug Establishment (EDE) - taking over some pharmaceutical services", "Emirate-level health authorities (e.g. Dubai Health Authority)"],
+      "explanation": "Pharmaceutical establishments (pharmacies, warehouses, manufacturers, marketing offices) need pre-approval and a licence, including licensed pharmacists. MOHAP has announced the transfer of part of its pharmaceutical services to the Emirates Drug Establishment, effective 29 December 2025, so check which body handles the specific service.",
+      "licensing_requirements": [
+        "Pre-licensing approval and final licence for the pharmaceutical establishment.",
+        "Licensed pharmacist in charge and required staff.",
+        "Trade name reservation and trade licence from the economic development department.",
+        "Medical products themselves need registration under the federal medical products law."
+      ],
+      "reference_url": "https://mohap.gov.ae/en/services/licensing-of-a-pharmaceutical-facility",
+      "additional_references": [
+        {"title": "MOHAP - transfer of services to the Emirates Drug Establishment", "url": "https://mohap.gov.ae/en/mte"}
+      ],
+      "jurisdiction_notes": "Dubai and some other emirates have their own health authorities; confirm the competent licensing body.",
+      "verification": {
+        "status": "partially_verified",
+        "notes": "MOHAP service and EDE transition confirmed on MOHAP pages. Which services have fully moved to EDE was not confirmed."
+      }
+    },
+    {
+      "id": "healthcare",
+      "activity_name": "Healthcare services",
+      "keywords": ["clinic", "hospital", "medical centre", "healthcare", "telemedicine", "doctor", "dental", "laboratory", "diagnostic", "physiotherapy", "medical services", "health facility"],
+      "default_classification": "regulated",
+      "allowed_classifications": ["regulated", "restricted"],
+      "regulatory_authorities": ["Dubai Health Authority (DHA) - Dubai", "Ministry of Health and Prevention (MOHAP) - northern emirates", "Department of Health - Abu Dhabi"],
+      "explanation": "Healthcare facilities and professionals must be licensed by the competent health authority. This is a regulated activity that is lawful with the right facility and professional licences. In Dubai the DHA licenses facilities and professionals, including in free zones.",
+      "licensing_requirements": [
+        "Health facility licence from the competent health authority (in Dubai via the DHA licensing system).",
+        "Each healthcare professional must hold an individual licence.",
+        "Trade licence from the relevant economic or free zone authority."
+      ],
+      "reference_url": "https://dha.gov.ae/en/dubai-health-licensing-system-shreyan",
+      "additional_references": [
+        {"title": "MOHAP services guide (facility licensing)", "url": "https://mohap.gov.ae/documents/d/guest/mohap_services-guide_En"}
+      ],
+      "jurisdiction_notes": "Authority depends on the emirate. A Department of Health - Abu Dhabi page was not verified.",
+      "verification": {
+        "status": "partially_verified",
+        "notes": "DHA and MOHAP licensing confirmed on their own pages. Abu Dhabi licensing was only referenced in DHA documentation."
+      }
+    },
+    {
+      "id": "lending",
+      "activity_name": "Financial lending services",
+      "keywords": ["loans", "lending", "credit", "financing", "buy now pay later", "BNPL", "microfinance", "peer-to-peer lending", "crowdfunding loans", "consumer credit", "short-term credit", "finance company", "payday"],
+      "default_classification": "restricted",
+      "allowed_classifications": ["restricted", "regulated", "no_issue"],
+      "regulatory_authorities": ["Central Bank of the UAE (CBUAE)"],
+      "explanation": "Providing finance or credit to the public is a licensed financial activity supervised by the Central Bank. The Finance Companies Regulation (C 3/2023) covers finance companies and restricted licence finance companies that may only offer short-term credit. Agents offering short-term credit such as buy-now-pay-later must partner with a licensed finance company or bank. Some activity, such as purely intra-group financing, may fall outside licensing, but this should be confirmed with the CBUAE.",
+      "licensing_requirements": [
+        "Central Bank licence (finance company or restricted licence finance company) for lending to customers.",
+        "Agents must partner with a licensed finance company or bank to offer short-term credit.",
+        "Free zone financial centres (DIFC, ADGM) have separate regulators."
+      ],
+      "reference_url": "https://centralbank.ae/en/licensing/",
+      "additional_references": [
+        {"title": "CBUAE Rulebook - Finance Companies Regulation", "url": "https://rulebook.centralbank.ae/en/rulebook/finance-companies-regulation-0"}
+      ],
+      "jurisdiction_notes": "Onshore: CBUAE. DIFC and ADGM have their own regulators.",
+      "verification": {
+        "status": "verified_official",
+        "notes": "Confirmed on CBUAE licensing and rulebook pages. The intra-group financing exception comes from a law-firm guide and is unverified."
+      }
+    },
+    {
+      "id": "food",
+      "activity_name": "Food businesses",
+      "keywords": ["restaurant", "cafe", "catering", "food truck", "cloud kitchen", "bakery", "food delivery", "food manufacturing", "food import", "kitchen", "meal prep", "food and beverage", "F&B"],
+      "default_classification": "regulated",
+      "allowed_classifications": ["regulated", "no_issue"],
+      "regulatory_authorities": ["Dubai Municipality - Food Safety Department (Dubai)", "Local municipality or food control authority in other emirates"],
+      "explanation": "Food businesses are lawful and common but need a trade licence plus food safety approvals. In Dubai the Dubai Municipality issues food permits and layout approvals, carries out inspections and grades establishments. Premises layout, a trained person in charge and food safety compliance are required.",
+      "licensing_requirements": [
+        "Trade licence authorising the food activity.",
+        "Food establishment permit and layout assessment from the competent municipality (Dubai Municipality in Dubai).",
+        "Pre-opening inspection and ongoing inspections.",
+        "A Person in Charge trained and certified in food safety."
+      ],
+      "reference_url": "https://www.dm.gov.ae/municipality-business/food-safety-department-2/important-information-to-food-establishment/",
+      "additional_references": [],
+      "jurisdiction_notes": "Other emirates and free zones use different food control authorities.",
+      "verification": {
+        "status": "partially_verified",
+        "notes": "Dubai Municipality food permit process confirmed on its pages; other emirates were not checked."
+      }
+    },
+    {
+      "id": "retail",
+      "activity_name": "Ordinary retail businesses",
+      "keywords": ["retail", "shop", "store", "e-commerce", "online store", "boutique", "general trading", "clothing", "electronics retail", "wholesale", "marketplace", "merchandise"],
+      "default_classification": "no_issue",
+      "allowed_classifications": ["no_issue", "regulated"],
+      "regulatory_authorities": ["Dubai Department of Economy and Tourism (DET) - Dubai mainland", "Relevant free zone authority (free zones)", "Economic development departments in other emirates"],
+      "explanation": "Ordinary retail and trading needs a trade licence from the mainland licensing authority or the free zone authority. Most general retail activity needs no further approval, but regulated goods categories (food, health products, cosmetics, electronics, tobacco, alcohol and so on) can need extra approvals.",
+      "licensing_requirements": [
+        "Trade licence from the mainland authority (DET in Dubai) or the free zone authority.",
+        "Additional permits only where the goods sold are in a regulated category."
+      ],
+      "reference_url": "https://dubaidet.gov.ae/en/licences-and-permits/business-licensing",
+      "additional_references": [],
+      "jurisdiction_notes": "Mainland licences are issued per emirate; free zone companies are licensed by their free zone authority.",
+      "verification": {
+        "status": "partially_verified",
+        "notes": "DET licensing confirmed on the DET site. Statement on regulated goods needing extra approval is from secondary sources and the u.ae restricted-items list."
+      }
+    }
+  ]
+}
